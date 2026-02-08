@@ -47,13 +47,25 @@ export function Projects({ show = 10 }: { show?: number }) {
                 {project?.about &&
                   project?.about?.map((about: string, idx: number) => (
                     <li
-                      className="text-base dark:text-zinc-200 text-zinc-800 lowercase"
+                      className="text-sm dark:text-zinc-200 text-zinc-800 lowercase"
                       key={idx}
                     >
                       {about}
                     </li>
                   ))}
               </ul>
+              {project?.tags && (
+                <div className="flex flex-wrap gap-1 mt-2">
+                  {project.tags.map((tag: string, idx: number) => (
+                    <span
+                      key={idx}
+                      className="text-[10px] bg-yellow-500/10 text-yellow-700 dark:text-yellow-300 rounded px-1.5 py-0.5 border border-yellow-500/20"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              )}
             </div>
           </div>
         ))}

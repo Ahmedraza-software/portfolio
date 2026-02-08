@@ -87,7 +87,7 @@ export function GitHubContributionGraph({
               {totalCount.toLocaleString("en")} contributions in {year} on{" "}
               <a
                 className="font-medium underline underline-offset-4"
-                href={`https://github.com/${"yagyaraj234"}`}
+                href={`https://github.com/${"Ahmedraza-software"}`}
                 target="_blank"
                 rel="noopener"
               >

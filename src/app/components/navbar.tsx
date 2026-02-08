@@ -19,10 +19,6 @@ export const navItems: NavItem[] = [
     name: "projects",
     link: "/projects",
   },
-  {
-    name: "blogs",
-    link: "/blog",
-  },
 ];
 
 export const Navbar = () => {

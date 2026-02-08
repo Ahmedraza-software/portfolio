@@ -1,40 +1,54 @@
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { IoMdMail } from "react-icons/io";
 import { PiReadCvLogoFill } from "react-icons/pi";
-import { FaXTwitter, FaMedium } from "react-icons/fa6";
 
 export const social_links = [
   {
     name: "Email",
-    url: "mailto:hey@yagyaraj.com",
+    url: "mailto:engrahmedsoft@gmail.com",
     icon: IoMdMail,
   },
   {
     name: "Github",
-    url: "https://github.com/yagyaraj234",
+    url: "https://github.com/Ahmedraza-software",
     icon: FaGithub,
   },
   {
     name: "LinkedIn",
-    url: "https://linkedin.com/in/yagyaraj234",
+    url: "https://www.linkedin.com/in/ahmedrazaaa/",
     icon: FaLinkedin,
   },
   {
-    name: "Twitter",
-    url: "https://twitter.com/yagyaraj234",
-    icon: FaXTwitter,
-  },
-  { name: "Medium", url: "https://medium.com/@yagyaraj234", icon: FaMedium },
-  {
     name: "Resume",
-    url: "https://drive.google.com/file/d/1nNQ-E0X8CAjEZ-wUyZvoiXG64TGVtyn9/view?usp=sharing",
+    url: "/resume.pdf",
     icon: PiReadCvLogoFill,
+  },
+];
+
+export const skillsCategories = [
+  {
+    category: "Frontend",
+    skills: ["React", "Next.js", "Vue", "Angular", "TailwindCSS", "Shadcn", "Framer Motion"],
+  },
+  {
+    category: "Backend",
+    skills: ["Node.js", "FastAPI", "Django", "Flask", "Python", "REST APIs"],
+  },
+  {
+    category: "Databases",
+    skills: ["MongoDB", "PostgreSQL", "MySQL", "Supabase", "Firebase"],
+  },
+  {
+    category: "Tools & Others",
+    skills: ["TypeScript", "Redux", "Prisma", "Docker", "C++"],
   },
 ];
 
 export const skills = [
   "React",
   "Next.js",
+  "Vue",
+  "Angular",
   "TailwindCSS",
   "Typescript",
   "Node.js",
@@ -46,30 +60,26 @@ export const skills = [
   "C++",
   "Python",
   "FastAPI",
+  "Django",
+  "Flask",
+  "Supabase",
+  "PostgreSQL",
+  "MySQL",
+  "Shadcn",
+  "Framer Motion",
 ];
 
 export const projectData = [
   {
-    id: 12,
-    name: "Collab",
-    git: "https://github.com/yagyaraj234/collab",
+    id: 1,
+    name: "MyChat",
+    git: "https://github.com/Ahmedraza-software/chat-frontend",
     status: "📦 Completed",
-    live: "https://collab-neon.vercel.app/",
+    live: "https://chat-frontend-k463-ahmedraza-softwares-projects.vercel.app/",
     about: [
-      "Designed and implemented a Trello-like application architecture, allowing users to create organizations, multiple boards per organization, and manage tasks with status updates and due dates",
-      "Integrated Stripe for seamless payment processing within the app, enhancing user experience and enabling subscription management for premium features.",
+      "Designed and developed a real-time chat application using FastAPI WebSockets and React, enabling instant bi-directional communication between users with low latency.",
+      "Implemented features including user authentication, real-time messaging, online/offline presence, and message delivery updates, ensuring a responsive and scalable chat experience.",
     ],
-  },
-  {
-    id: 1242,
-    name: "Workbot",
-    git: "https://github.com/yagyaraj234/intelli-docs",
-    status: "⏳ On-Going",
-    live: "https://workbot.site",
-    about: [
-      "Architected a versatile document processing system using RAG methodology, integrating Pinecone for vector embeddings and Jina AI for robust data extraction across multiple file formats (PDFs, code, plain text).",
-      "Developed an intuitive workspace system that allows users to create dedicated environments for different purposes (general chat, code reviews, YouTube video analysis), each optimized for specific content types and use cases.",
-      "Engineered persistent chat history and similarity search functionality, enabling contextual conversations and intelligent information retrieval across different file types and previous interactions.",
-    ],
+    tags: ["FastAPI", "WebSockets", "React", "JavaScript", "RealTime", "JWT", "PostgreSQL", "Async", "FullStack", "Supabase", "Python"],
   },
 ];

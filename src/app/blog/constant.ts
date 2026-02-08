@@ -1,10 +1,10 @@
 export  const userBlog = {
-    ogImage: "https://yagyaraj.com/post/blog-og.png",
-    siteTitle: "Blog",
-    siteDescription: "Yagyaraj Lodhi's Blog",
-    siteUrl: "https://yagyaraj.com/blog",
-    website: "https://yagyaraj.com/blog",
-    displayName: "Yagyaraj Lodhi",
-    keywords: ["Yagyaraj Lodhi", "Yagyaraj Lodhi Blog", "Yagyaraj Lodhi Portfolio"],
-    username:"yagyaraj234"
+    ogImage: "https://ahmedraza.dev/api/og",
+    siteTitle: "Ahmad - Blog",
+    siteDescription: "Ahmad's Blog",
+    siteUrl: "https://ahmedraza.dev/blog",
+    website: "https://ahmedraza.dev/blog",
+    displayName: "Ahmad",
+    keywords: ["Ahmad", "Ahmad Blog", "Ahmad Portfolio"],
+    username:"ahmedraza"
 }

@@ -8,6 +8,18 @@ export interface Job {
 }
 
 /**
+ * Experience/Work history information
+ */
+export interface Experience {
+  title: string;
+  company: string;
+  website?: string;
+  startDate: string;
+  endDate: string;
+  description: string[];
+}
+
+/**
  * User profile information with SEO optimization
  */
 export interface User {
@@ -24,6 +36,7 @@ export interface User {
   flipSentences?: string[];
   jobTitle: string;
   jobs: Job[];
+  experiences?: Experience[];
   about: string;
 
   // Contact Information

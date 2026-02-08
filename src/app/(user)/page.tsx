@@ -2,8 +2,7 @@ import Link from "next/link";
 import { Journey } from "./_components/journey";
 import OpenToWork from "./_components/open-to-work";
 import { Projects } from "./_components/projects";
-import { skills } from "@/app/components/static-content";
-import { GitHubContributions } from "@/app/components/github-contributions";
+import { skillsCategories } from "@/app/components/static-content";
 
 export default function Home() {
   return (
@@ -24,33 +23,27 @@ export default function Home() {
       <div className="mt-8">
         <h2 className="font-semibold text-lg">skills.</h2>
 
-        <div className="flex flex-wrap gap-x-2 gap-y-2 pt-4">
-          {skills.map((skill, idx) => (
-            <div
-              key={idx}
-              className="bg-zinc-900 hover:bg-zinc-800 text-white dark:hover:bg-zinc-800 dark:bg-zinc-700 rounded-md px-2 py-1 text-sm transition-colors duration-500 ease-in-out lowercase"
-            >
-              {skill.toLowerCase()}
+        <div className="space-y-4 pt-4">
+          {skillsCategories.map((category, idx) => (
+            <div key={idx}>
+              <h3 className="text-sm font-medium text-yellow-600 dark:text-yellow-400 mb-2 lowercase">
+                {category.category}
+              </h3>
+              <div className="flex flex-wrap gap-x-2 gap-y-2">
+                {category.skills.map((skill, skillIdx) => (
+                  <div
+                    key={skillIdx}
+                    className="bg-zinc-900 hover:bg-zinc-800 text-white dark:hover:bg-zinc-800 dark:bg-zinc-700 rounded-md px-2 py-1 text-sm transition-colors duration-500 ease-in-out lowercase"
+                  >
+                    {skill.toLowerCase()}
+                  </div>
+                ))}
+              </div>
             </div>
           ))}
         </div>
       </div>
-      <GitHubContributions />
 
-      <div className="mt-8">
-        <h2 className="font-semibold text-lg">writing.</h2>
-        <div className="mt-2 dark:text-zinc-200 text-zinc-800 text-base">
-          I've started writing{" "}
-          <Link
-            href="/blog"
-            className="hover:text-yellow-500 underline transition-colors duration-300 ease-in-out"
-          >
-            blogs
-          </Link>{" "}
-          to help others improve their engineering skills. Stay tuned for more
-          content!
-        </div>
-      </div>
       <div className="mt-8">
         <h2 className="font-semibold text-lg">contact.</h2>
         <p className="mt-2 dark:text-zinc-200 text-zinc-800 text-base">
@@ -64,7 +57,7 @@ export default function Home() {
           </Link>{" "}
           or{" "}
           <Link
-            href="mailto:hey@yagyaraj.com"
+            href="mailto:engrahmedsoft@gmail.com"
             className="hover:text-yellow-500 underline transition-colors duration-300 ease-in-out"
             target="_blank"
           >
